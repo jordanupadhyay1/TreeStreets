@@ -1,0 +1,17 @@
+[general]
+name=TreeStreets
+qgisMinimumVersion=4.0
+description=Count and summarize street trees along street segments.
+version=0.1.0
+author=Jordan Upadhyay
+email=jordanupadhyay@proton.me
+about=Buffers each street centerline by a user-set distance and assigns every tree to its single closest street segment. Reports tree count, species count, most common species and its share, mean and median of a chosen size field (such as DBH), segment length, and tree density per reference length. Requires a projected CRS.
+category=Vector
+icon=icon.png
+experimental=True
+hasProcessingProvider=yes
+supportsQt6=True
+tags=street trees, urban forestry, tree inventory, density
+homepage=https://github.com/jordanupadhyay1/TreeStreets
+repository=https://github.com/jordanupadhyay1/TreeStreets
+tracker=https://github.com/jordanupadhyay1/TreeStreets/issues
