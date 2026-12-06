@@ -13,7 +13,7 @@ assigned to its single closest street segment, so no tree is counted twice.
 
 ## Requirements
 - QGIS 4.0 or later
-- Street centerline layer in a projected CRS (for example EPSG:2272 for Philadelphia)
+- Street centerline layer in a projected CRS
 - Tree inventory point data layer
 
 ## Installation
