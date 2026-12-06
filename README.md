@@ -15,5 +15,13 @@ assigned to its single closest street segment, so no tree is counted twice.
 - QGIS 4.0 or later
 - Street layer in a projected CRS (for example EPSG:2272 for Philadelphia)
 
+## Installation
+
+TreeStreets is available through the official QGIS Plugin Repository.
+1. Open QGIS.
+2. Navigate to Plugins → Manage and Install Plugins.
+3. Search for TreeStreets.
+4. Select TreeStreets and click Install Plugin.
+
 ## License
 GPL v2
